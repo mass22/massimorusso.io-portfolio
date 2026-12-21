@@ -26,5 +26,5 @@ platforms:
     url: https://www.youtube.com/channel/UCMYbBAzF4nqB4R29vRJ3hXg
     icon: i-simple-icons-youtube
   - label: RSS
-    url: https://feed.ausha.co/pJ1YkF6eXmgj
+    url: https://castopod.onparledev.com/@onparledev/feed.xml
     icon: i-lucide-rss
