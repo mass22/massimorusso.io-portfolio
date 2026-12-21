@@ -1,5 +1,5 @@
 export default defineEventHandler(async () => {
-  const RSS_FEED_URL = 'https://feed.ausha.co/pJ1YkF6eXmgj'
+  const RSS_FEED_URL = 'https://castopod.onparledev.com/@onparledev/feed.xml'
 
   try {
     // Récupérer le flux RSS
